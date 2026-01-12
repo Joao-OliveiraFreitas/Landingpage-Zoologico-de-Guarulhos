@@ -1,0 +1,204 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.menu{
+    display: flex;
+    background-color: #283229e4;
+    border-bottom: 10px;
+    padding: 0px 5px;
+    border-color: #000000;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu img{
+    display: flex;
+    width: auto;
+    height: 45px;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+nav ul li{
+    margin-right: 15px;
+    margin-left: 15px;
+}
+.button {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+}
+.button_logo{
+    transition: all 0.3s ease;
+}
+.button_logo:hover{
+    transform: scale(1.03);
+}
+.button:hover {
+    background-color: #555;
+    border-radius: 5px;
+    transform: scale(1.1);
+    color: #0073ff;
+}
+.button:active {
+    background-color: #005fd3;
+    color: #fff;
+}
+
+
+#home{
+    width: 100%;
+    height: 90vh;
+    background-image: url('images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#about{
+    display: flex;
+    overflow: hidden;
+}
+.about_left{
+    color: #055c39;
+    display: flex;
+    margin-left: 25px;
+    font-size: 25px;
+    width: 45%;
+    align-items: center;
+}
+.about_right{
+    text-align: justify;
+    margin: 25px;
+    padding: 10px;
+    width: 55%;
+    line-height: 1.4;
+}
+.about_right h3{
+    color: #005fd3;
+}
+
+
+#galery{
+    color: #fff;
+    padding: 5px;
+    background-color: #233824;
+    border-radius: 7px;
+    font-size: 20px;
+    text-align: center;
+}
+.animal{
+    width: 20%;
+    border-radius: 3px;
+    height: auto;
+}
+
+
+#bicho_legal{
+    display: flex;
+    overflow: hidden;
+    margin: 25px;
+    text-align: justify;
+    line-height: 1.4;
+}
+#bicho_legal h2{
+    color: #005fd3;
+    font-size: 30px;
+}
+#bicho_legal h3{
+    font-size: 30px;
+    color: #055C39;
+}
+.bicho_left{
+    width: 50%;
+}
+.bicho_right{
+    margin-left: 25px;
+    font-size: 27px;
+    display: flex;
+    width: 50%;
+    align-items: center;
+}
+
+
+#where {
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    color: #fff; 
+    border-radius: 7px;
+    background-color: #193f6eeb;
+}
+#where h2 {
+    color: rgba(247, 218, 49, 0.912);
+}
+.where_left {
+    font-size: 25px;
+    width: 45%;
+    margin: 25px;
+    text-align: center;
+    align-content: center;
+}
+.where_right {
+    margin-left: 20px;
+    align-content: center;
+    width: 45%;
+    flex-grow: 1;
+}
+iframe {
+    padding: 15px;
+    border: 0;
+}
+.icon {
+    color: #fff;
+    width: 64px;
+    height: auto;
+}
+#where .contacts li {
+    list-style: none;
+}
+#where .contacts a {
+    color: #fff; 
+    display: flex; 
+    align-items: center; 
+}
+
+
+#conclusion{
+    padding: 15px;
+    margin: 0 auto;
+    max-width: 800px;
+    text-align: justify;
+    line-height: 1.4;
+}
+#conclusion h2{
+    color: #055C39;
+    font-size: 30px;
+    text-align: center;
+}
+
+
+.footer{
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #2c2c2c;
+    color: #fff;
+    text-align: center;
+    padding: 7px;
+}
+.footer a{
+    color: #fff;
+}
